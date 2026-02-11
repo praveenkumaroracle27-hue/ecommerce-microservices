@@ -1,0 +1,10 @@
+com/ecommerce/common/events/PaymentFailedEvent.class
+com/ecommerce/common/events/PaymentFailedEvent$PaymentFailedEventBuilder.class
+com/ecommerce/common/events/OrderCreatedEvent.class
+com/ecommerce/common/events/InventoryReservationFailedEvent.class
+com/ecommerce/common/events/OrderCreatedEvent$OrderCreatedEventBuilder.class
+com/ecommerce/common/events/OrderCreatedEvent$OrderItem.class
+com/ecommerce/common/events/InventoryReservedEvent$InventoryReservedEventBuilder.class
+com/ecommerce/common/events/InventoryReservationFailedEvent$InventoryReservationFailedEventBuilder.class
+com/ecommerce/common/events/OrderCreatedEvent$OrderItem$OrderItemBuilder.class
+com/ecommerce/common/events/InventoryReservedEvent.class
